@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Oyera Auto Service Bay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">OYERA AUTO</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="customer_registration.html">Customers</a></li>
+        <li><a href="technician_registration.html">Technicians</a></li>
+        <li><a href="customer_view.html">Customer View</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       LOGIN PAGE
+       ============================================ -->
+  <div class="page-background" style="background-image: url('https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1920&q=80');">
+    <div class="page-content" style="justify-content: center; min-height: calc(100vh - 64px - 280px);">
+
+      <!-- Login Card -->
+      <div class="login-card">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Sign in to your account</p>
+        <form action="dashboard.html" method="post">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+          </div>
+          <div class="login-extras">
+            <label>
+              <input type="checkbox" name="remember" id="remember">
+              Remember Me
+            </label>
+            <a href="#">Forgot Password?</a>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Login</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>Oyera Auto Service Bay</h3>
+        <p>Your trusted partner for professional vehicle maintenance and repair services.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>Plot 42, Industrial Road</li>
+          <li>Kampala, Uganda</li>
+          <li>Phone: +256 701 234 567</li>
+          <li>Email: info@oyeraauto.com</li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="customer_registration.html">Register Customer</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="customer_registration.html">Vehicle Repair</a></li>
+          <li><a href="customer_registration.html">Engine Diagnostics</a></li>
+          <li><a href="customer_registration.html">Brake Service</a></li>
+          <li><a href="customer_registration.html">Oil Change</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Oyera Auto Service Bay. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

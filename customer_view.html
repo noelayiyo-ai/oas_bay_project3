@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer View - Oyera Auto Service Bay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">OYERA AUTO</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="customer_registration.html">Customers</a></li>
+        <li><a href="technician_registration.html">Technicians</a></li>
+        <li><a href="customer_view.html" class="active">Customer View</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       CUSTOMER VIEW PAGE
+       ============================================ -->
+  <div class="page-background" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80');">
+    <div class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Customer View</h1>
+        <p>Search and view all customer service records</p>
+      </div>
+
+      <!-- ============================================
+           SEARCH SECTION
+           ============================================ -->
+      <div class="search-section">
+        <h2>Search by</h2>
+        <form action="#" method="get" class="search-form">
+          <div class="form-group">
+            <label for="searchName">Customer Name</label>
+            <input type="text" id="searchName" name="searchName" placeholder="Enter customer name">
+          </div>
+          <div class="form-group">
+            <label for="searchVehicle">Vehicle Number</label>
+            <input type="text" id="searchVehicle" name="searchVehicle" placeholder="e.g. UAB 123X">
+          </div>
+          <div class="form-group">
+            <label for="searchPhone">Phone Number</label>
+            <input type="tel" id="searchPhone" name="searchPhone" placeholder="Enter phone number">
+          </div>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+
+      <!-- ============================================
+           CUSTOMER TABLE
+           ============================================ -->
+      <div class="table-container">
+        <h2>Service Records</h2>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Vehicle</th>
+                <th>Service</th>
+                <th>Technician</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>John Okello</td>
+                <td>UAB 123X - Toyota Corolla</td>
+                <td>Oil Change & Filter</td>
+                <td>Moses K.</td>
+                <td><span class="badge badge-completed">Completed</span></td>
+                <td>2026-06-25</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Sarah Nakato</td>
+                <td>UBC 456Y - Nissan X-Trail</td>
+                <td>Brake Pad Replacement</td>
+                <td>James A.</td>
+                <td><span class="badge badge-progress">In Progress</span></td>
+                <td>2026-06-26</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+              <tr>
+                <td>David Mukasa</td>
+                <td>UCD 789Z - Isuzu D-Max</td>
+                <td>Engine Diagnostics</td>
+                <td>Paul B.</td>
+                <td><span class="badge badge-waiting">Waiting</span></td>
+                <td>2026-06-27</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Grace Nambi</td>
+                <td>UDE 012A - Mazda 3</td>
+                <td>Transmission Service</td>
+                <td>Moses K.</td>
+                <td><span class="badge badge-progress">In Progress</span></td>
+                <td>2026-06-27</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+              <tr>
+                <td>James Otim</td>
+                <td>UEF 345B - BMW X5</td>
+                <td>Tire Replacement</td>
+                <td>James A.</td>
+                <td><span class="badge badge-completed">Completed</span></td>
+                <td>2026-06-24</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Patricia Auma</td>
+                <td>UFG 678C - Mercedes C-Class</td>
+                <td>Full Service</td>
+                <td>Paul B.</td>
+                <td><span class="badge badge-waiting">Waiting</span></td>
+                <td>2026-06-27</td>
+                <td>
+                  <a href="#" class="btn btn-sm btn-success">View</a>
+                  <a href="#" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>Oyera Auto Service Bay</h3>
+        <p>Your trusted partner for professional vehicle maintenance and repair services.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>Plot 42, Industrial Road</li>
+          <li>Kampala, Uganda</li>
+          <li>Phone: +256 701 234 567</li>
+          <li>Email: info@oyeraauto.com</li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="customer_registration.html">Register Customer</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="customer_registration.html">Vehicle Repair</a></li>
+          <li><a href="customer_registration.html">Engine Diagnostics</a></li>
+          <li><a href="customer_registration.html">Brake Service</a></li>
+          <li><a href="customer_registration.html">Oil Change</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Oyera Auto Service Bay. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

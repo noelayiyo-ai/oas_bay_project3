@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Registration - Oyera Auto Service Bay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">OYERA AUTO</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="customer_registration.html" class="active">Customers</a></li>
+        <li><a href="technician_registration.html">Technicians</a></li>
+        <li><a href="customer_view.html">Customer View</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       CUSTOMER REGISTRATION PAGE
+       ============================================ -->
+  <div class="page-background" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');">
+    <div class="page-content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Customer Registration</h1>
+        <p>Register a new customer and their vehicle details</p>
+      </div>
+
+      <!-- Registration Form -->
+      <div class="glass-form">
+        <h2>New Customer & Vehicle Details</h2>
+        <form action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="customerName">Customer Name</label>
+              <input type="text" id="customerName" name="customerName" placeholder="Enter full name" required>
+            </div>
+            <div class="form-group">
+              <label for="phoneNumber">Phone Number</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +256 701 234 567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="customer@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="nationalId">National ID</label>
+              <input type="text" id="nationalId" name="nationalId" placeholder="Enter National ID number" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="vehicleReg">Vehicle Registration Number</label>
+            <input type="text" id="vehicleReg" name="vehicleReg" placeholder="e.g. UAB 123X" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="vehicleBrand">Vehicle Brand</label>
+              <input type="text" id="vehicleBrand" name="vehicleBrand" placeholder="e.g. Toyota, Nissan, BMW" required>
+            </div>
+            <div class="form-group">
+              <label for="vehicleModel">Vehicle Model</label>
+              <input type="text" id="vehicleModel" name="vehicleModel" placeholder="e.g. Corolla, X-Trail" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="vehicleColor">Vehicle Color</label>
+              <input type="text" id="vehicleColor" name="vehicleColor" placeholder="e.g. Silver, Black, Blue" required>
+            </div>
+            <div class="form-group">
+              <label for="serviceDate">Date</label>
+              <input type="date" id="serviceDate" name="serviceDate" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceRequired">Service Required</label>
+            <textarea id="serviceRequired" name="serviceRequired" rows="3" placeholder="Describe the service needed (e.g. Oil change, Brake repair, Engine diagnostics)" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>Oyera Auto Service Bay</h3>
+        <p>Your trusted partner for professional vehicle maintenance and repair services.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>Plot 42, Industrial Road</li>
+          <li>Kampala, Uganda</li>
+          <li>Phone: +256 701 234 567</li>
+          <li>Email: info@oyeraauto.com</li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="customer_registration.html">Register Customer</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="customer_registration.html">Vehicle Repair</a></li>
+          <li><a href="customer_registration.html">Engine Diagnostics</a></li>
+          <li><a href="customer_registration.html">Brake Service</a></li>
+          <li><a href="customer_registration.html">Oil Change</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Oyera Auto Service Bay. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
